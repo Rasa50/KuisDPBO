@@ -6,7 +6,7 @@ class Cilok:
     def __init__(self, kode: str, nama: str, isian: IsianCilok, harga: float, berat: float):
         self.kode = kode
         self.nama = nama
-        self.isian = isian  # Atribut ini sekarang adalah objek dari kelas IsianCilok
+        self.isian = isian
         self.harga = harga
         self.berat = berat
 
